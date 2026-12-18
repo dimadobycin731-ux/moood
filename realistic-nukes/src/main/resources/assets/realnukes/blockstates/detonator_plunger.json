@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "realnukes:block/detonator_plunger"
+    },
+    "powered=true": {
+      "model": "realnukes:block/detonator_plunger_pressed"
+    }
+  }
+}

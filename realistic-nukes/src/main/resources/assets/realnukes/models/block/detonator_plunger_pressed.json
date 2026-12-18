@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "realnukes:block/plunger_top_down",
+    "bottom": "realnukes:block/nuke_bottom",
+    "side": "realnukes:block/plunger_side",
+    "particle": "realnukes:block/plunger_side"
+  }
+}

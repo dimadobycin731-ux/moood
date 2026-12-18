@@ -1,0 +1,26 @@
+{
+  "blast": {
+    "subtitle": "subtitles.realnukes.blast",
+    "sounds": [
+      {
+        "name": "realnukes:blast"
+      }
+    ]
+  },
+  "beep": {
+    "subtitle": "subtitles.realnukes.beep",
+    "sounds": [
+      {
+        "name": "realnukes:beep"
+      }
+    ]
+  },
+  "geiger": {
+    "subtitle": "subtitles.realnukes.geiger",
+    "sounds": [
+      {
+        "name": "realnukes:geiger"
+      }
+    ]
+  }
+}

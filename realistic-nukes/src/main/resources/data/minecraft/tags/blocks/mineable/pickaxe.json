@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "realnukes:nuke_tactical",
+    "realnukes:nuke_standard",
+    "realnukes:nuke_strategic",
+    "realnukes:detonator_plunger"
+  ]
+}
